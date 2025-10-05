@@ -1,0 +1,7 @@
+{
+  "name": "Spelling Bee Footprints centreado tecla y mic",
+  "description": "A tool to convert a list of words into individual MP3 files. Configure the voice and speed, input words, generate the audio for each word, and download all files in a single ZIP archive named after your course.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
